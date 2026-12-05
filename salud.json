@@ -1394,6 +1394,221 @@
      "g": 0
     }
    }
+  },
+  {
+   "fecha": "2026-12-05",
+   "lists": {
+    "https://iptv-org.github.io/iptv/countries/ec.m3u": {
+     "ok": true,
+     "n": 121,
+     "g": 4
+    },
+    "https://raw.githubusercontent.com/velfin13/tv-ecuador-m3u/main/playlist.m3u": {
+     "ok": true,
+     "n": 8,
+     "g": 0
+    },
+    "https://www.m3u.cl/lista/EC.m3u": {
+     "ok": true,
+     "n": 25,
+     "g": 0
+    },
+    "https://iptv-org.github.io/iptv/languages/spa.m3u": {
+     "ok": true,
+     "n": 2442,
+     "g": 97
+    },
+    "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mx_pluto.m3u": {
+     "ok": true,
+     "n": 183,
+     "g": 0
+    },
+    "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mx_samsung.m3u": {
+     "ok": true,
+     "n": 6,
+     "g": 0
+    },
+    "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_pluto.m3u": {
+     "ok": true,
+     "n": 393,
+     "g": 0
+    },
+    "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_samsung.m3u": {
+     "ok": true,
+     "n": 378,
+     "g": 46
+    },
+    "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_tubi.m3u": {
+     "ok": true,
+     "n": 77,
+     "g": 0
+    },
+    "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_xumo.m3u": {
+     "ok": true,
+     "n": 107,
+     "g": 12
+    },
+    "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_roku.m3u": {
+     "ok": true,
+     "n": 31,
+     "g": 1
+    },
+    "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_plex.m3u": {
+     "ok": true,
+     "n": 22,
+     "g": 1
+    },
+    "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_stirr.m3u": {
+     "ok": true,
+     "n": 65,
+     "g": 4
+    },
+    "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_vizio.m3u": {
+     "ok": true,
+     "n": 425,
+     "g": 13
+    },
+    "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8": {
+     "ok": true,
+     "n": 2181,
+     "g": 56
+    },
+    "https://iptv-org.github.io/iptv/countries/mx.m3u": {
+     "ok": true,
+     "n": 179,
+     "g": 3
+    },
+    "https://iptv-org.github.io/iptv/countries/co.m3u": {
+     "ok": true,
+     "n": 170,
+     "g": 9
+    },
+    "https://iptv-org.github.io/iptv/countries/ar.m3u": {
+     "ok": true,
+     "n": 226,
+     "g": 15
+    },
+    "https://iptv-org.github.io/iptv/countries/es.m3u": {
+     "ok": true,
+     "n": 304,
+     "g": 9
+    },
+    "https://iptv-org.github.io/iptv/countries/pe.m3u": {
+     "ok": true,
+     "n": 222,
+     "g": 7
+    },
+    "https://iptv-org.github.io/iptv/countries/cl.m3u": {
+     "ok": true,
+     "n": 223,
+     "g": 9
+    },
+    "https://iptv-org.github.io/iptv/countries/ve.m3u": {
+     "ok": true,
+     "n": 109,
+     "g": 5
+    },
+    "https://iptv-org.github.io/iptv/countries/uy.m3u": {
+     "ok": true,
+     "n": 54,
+     "g": 2
+    },
+    "https://iptv-org.github.io/iptv/countries/py.m3u": {
+     "ok": true,
+     "n": 109,
+     "g": 3
+    },
+    "https://iptv-org.github.io/iptv/countries/bo.m3u": {
+     "ok": true,
+     "n": 124,
+     "g": 2
+    },
+    "https://iptv-org.github.io/iptv/countries/pa.m3u": {
+     "ok": true,
+     "n": 30,
+     "g": 0
+    },
+    "https://iptv-org.github.io/iptv/countries/cr.m3u": {
+     "ok": true,
+     "n": 66,
+     "g": 1
+    },
+    "https://iptv-org.github.io/iptv/countries/gt.m3u": {
+     "ok": true,
+     "n": 66,
+     "g": 1
+    },
+    "https://iptv-org.github.io/iptv/countries/hn.m3u": {
+     "ok": true,
+     "n": 81,
+     "g": 5
+    },
+    "https://iptv-org.github.io/iptv/countries/sv.m3u": {
+     "ok": true,
+     "n": 37,
+     "g": 5
+    },
+    "https://iptv-org.github.io/iptv/countries/ni.m3u": {
+     "ok": true,
+     "n": 21,
+     "g": 4
+    },
+    "https://iptv-org.github.io/iptv/countries/do.m3u": {
+     "ok": true,
+     "n": 263,
+     "g": 5
+    },
+    "https://iptv-org.github.io/iptv/countries/pr.m3u": {
+     "ok": true,
+     "n": 27,
+     "g": 0
+    },
+    "https://iptv-org.github.io/iptv/countries/cu.m3u": {
+     "ok": true,
+     "n": 5,
+     "g": 0
+    },
+    "https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u": {
+     "ok": true,
+     "n": 1443,
+     "g": 84
+    },
+    "https://teleonline.github.io/listas/tv.m3u8": {
+     "ok": true,
+     "n": 577,
+     "g": 8
+    },
+    "https://raw.githubusercontent.com/CharlieII/IPTV_mexico/refs/heads/main/lista.m3u": {
+     "ok": true,
+     "n": 278,
+     "g": 9
+    },
+    "https://www.tdtchannels.com/lists/tv.m3u8": {
+     "ok": true,
+     "n": 576,
+     "g": 11
+    },
+    "https://raw.githubusercontent.com/dzh0ni/iPTV-FREE-LIST/master/iPTV-Free-List_TV.m3u": {
+     "ok": true,
+     "n": 260,
+     "g": 29
+    },
+    "https://raw.githubusercontent.com/JMigue85/IPTV-SV/refs/heads/main/IPTVSV.m3u": {
+     "ok": true,
+     "n": 1957,
+     "g": 65
+    },
+    "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plex_mx.m3u": {
+     "ok": true,
+     "n": 274,
+     "g": 4
+    },
+    "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_mx.m3u": {
+     "ok": true,
+     "n": 203,
+     "g": 0
+    }
+   }
   }
  ]
 }
