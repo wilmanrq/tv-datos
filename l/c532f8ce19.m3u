@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://epg.kanya.io/us/guide.xml.gz"
-#CLOUD t=1796486023 kept=19 of=393
+#CLOUD t=1796497115 kept=19 of=393
 #EXTINF:-1 tvg-id="CBSenespanol.us@SD",CBS en español
 https://jmp2.uk/plu-668c5cb4f01dbe0008dd4082.m3u8
 #EXTINF:-1 tvg-id="CineAdrenalina.us@SD",Cine adrenalina
