@@ -1,4 +1,4 @@
 #EXTM3U x-tvg-url="https://epg.kanya.io/us/guide.xml.gz"
-#CLOUD t=1797684670 kept=1 of=25
+#CLOUD t=1797694744 kept=1 of=25
 #EXTINF:-1 tvg-id="FoxDeportes.us@SD",Fox Sports en Espanol (720p)
 https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8
